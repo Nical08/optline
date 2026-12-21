@@ -1,0 +1,5 @@
+name: Flags that can be turned off with `--no-`
+module: src/optline/parser.py
+base: 7a5d4e3
+steps:
+  - run: python check.py negatable-flags

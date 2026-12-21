@@ -1,0 +1,5 @@
+name: Restrict an option to a set of choices
+module: src/optline/parser.py
+base: 7a5d4e3
+steps:
+  - run: python check.py value-choices

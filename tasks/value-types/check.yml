@@ -1,0 +1,5 @@
+name: Convert option values with `type`
+module: src/optline/parser.py
+base: 7a5d4e3
+steps:
+  - run: python check.py value-types

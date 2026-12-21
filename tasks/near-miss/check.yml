@@ -1,0 +1,5 @@
+name: Suggest the closest option for a mistyped name
+module: src/optline/parser.py
+base: 7a5d4e3
+steps:
+  - run: python check.py near-miss

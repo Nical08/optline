@@ -1,0 +1,5 @@
+name: Options that can be given more than once
+module: src/optline/parser.py
+base: 7a5d4e3
+steps:
+  - run: python check.py repeat-options
